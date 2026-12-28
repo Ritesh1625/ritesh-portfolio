@@ -1,0 +1,1661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ritesh Mahato - 9 to 5 &amp; 5 to 9</title>
+  <meta name="description" content="Ritesh Mahato - IIT (ISM) Dhanbad graduate, Ex-AAI Junior Executive in commercial operations and contracts. Targeting BizOps, operations, and strategy roles." />
+  <meta property="og:title" content="Ritesh Mahato" />
+  <meta property="og:description" content="Ex-AAI Junior Executive in commercial operations and contracts. Targeting BizOps, operations, and strategy roles." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%238B5CF6'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-family='system-ui,sans-serif' font-size='26' font-weight='800' fill='%23ffffff'%3ERM%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      /* 9 to 5 (Light Lavender) */
+      --bg: #ece8f7;
+      --bg-card: #ffffff;
+      --bg-card-alt: #141416;
+      --bg-pill: #ede9fe;
+      --pill-ink: #4c3b7a;
+      --pill-border: rgba(124, 58, 237, 0.16);
+      --ink: #141416;
+      --ink-muted: #5b5568;
+      --ink-alt: #f7f5fc;
+      --ink-alt-muted: #b6b0c4;
+      --accent: #7c3aed;
+      --accent-soft: #c4b5fd;
+      --accent-shadow: #9b87f5;
+      --accent-badge: #dcd3fa;
+      --border: #18181b;
+      --border-soft: rgba(24, 24, 27, 0.14);
+      --toggle-bg: rgba(255, 255, 255, 0.82);
+      --toggle-active-bg: #141416;
+      --toggle-active-ink: #ffffff;
+      --arch-grad: linear-gradient(155deg, #e0d7fb 0%, #c4b5fd 52%, #a78bfa 100%);
+      --doodle-color: #c4b5fd;
+      --status-dot: #34d399;
+      --dashed-bg: rgba(237, 233, 254, 0.55);
+      --dashed-border: rgba(124, 58, 237, 0.38);
+      --glow-1: rgba(167, 139, 250, 0.18);
+      --glow-2: rgba(196, 181, 253, 0.28);
+      --radius-lg: 26px;
+      --radius-md: 18px;
+      --radius-pill: 999px;
+      --max-w: 1080px;
+    }
+
+    /* 5 to 9 (Dark Plum Obsidian) */
+    body[data-mode="life"] {
+      --bg: #0f0c17;
+      --bg-card: #181326;
+      --bg-card-alt: #231c38;
+      --bg-pill: rgba(196, 181, 253, 0.12);
+      --pill-ink: #ddd6fe;
+      --pill-border: rgba(196, 181, 253, 0.28);
+      --ink: #f5f2fc;
+      --ink-muted: #b4abca;
+      --ink-alt: #f5f2fc;
+      --ink-alt-muted: #c8bfe0;
+      --accent: #a78bfa;
+      --accent-soft: #7c3aed;
+      --accent-shadow: #8b5cf6;
+      --accent-badge: #2a2145;
+      --border: #3a3058;
+      --border-soft: rgba(196, 181, 253, 0.18);
+      --toggle-bg: rgba(24, 19, 38, 0.86);
+      --toggle-active-bg: #a78bfa;
+      --toggle-active-ink: #0f0c17;
+      --arch-grad: linear-gradient(155deg, #2e244d 0%, #4c3b7a 52%, #7c3aed 100%);
+      --doodle-color: #6d5aa6;
+      --status-dot: #a78bfa;
+      --dashed-bg: rgba(167, 139, 250, 0.08);
+      --dashed-border: rgba(196, 181, 253, 0.32);
+      --glow-1: rgba(124, 58, 237, 0.22);
+      --glow-2: rgba(139, 92, 246, 0.16);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+      min-height: 100vh;
+      overflow-x: hidden;
+      transition: background-color 0.32s ease, color 0.32s ease;
+      background-image:
+        radial-gradient(circle at 8% 12%, var(--glow-1) 0, transparent 28%),
+        radial-gradient(circle at 92% 28%, var(--glow-2) 0, transparent 30%),
+        radial-gradient(circle at 14% 76%, var(--glow-1) 0, transparent 26%),
+        radial-gradient(circle at 85% 88%, var(--glow-2) 0, transparent 24%);
+    }
+
+    /* Background doodles */
+    .doodle {
+      position: fixed;
+      pointer-events: none;
+      opacity: 0.45;
+      z-index: 0;
+      color: var(--doodle-color);
+      transition: color 0.32s ease;
+    }
+    .d1 { top: 8%; left: 3%; width: 22px; }
+    .d2 { top: 19%; right: 4%; width: 24px; }
+    .d3 { top: 48%; left: 2.5%; width: 20px; }
+    .d4 { top: 68%; right: 3.5%; width: 28px; }
+    .d5 { bottom: 9%; left: 4%; width: 18px; }
+
+    /* Sticky Switcher Bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      padding: 14px 18px;
+      display: flex;
+      justify-content: center;
+      pointer-events: none;
+    }
+
+    .topbar-inner {
+      pointer-events: auto;
+      width: 100%;
+      max-width: var(--max-w);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 8px 10px 8px 18px;
+      border-radius: var(--radius-pill);
+      background: var(--toggle-bg);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 2px solid var(--border);
+      transition: background-color 0.32s ease, border-color 0.32s ease;
+    }
+
+    .wordmark {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    .wordmark span {
+      color: var(--accent);
+    }
+
+    .mode-switch {
+      display: inline-flex;
+      padding: 3px;
+      border-radius: var(--radius-pill);
+      background: var(--bg-pill);
+      border: 1.5px solid var(--border-soft);
+      gap: 3px;
+    }
+
+    .mode-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      border-radius: var(--radius-pill);
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .mode-btn.active {
+      background: var(--toggle-active-bg);
+      color: var(--toggle-active-ink);
+    }
+
+    /* Main Container */
+    .page {
+      position: relative;
+      z-index: 1;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 18px 18px 60px;
+    }
+
+    .face {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+      animation: fadeSwap 0.28s ease;
+    }
+
+    .face[hidden] {
+      display: none !important;
+    }
+
+    @keyframes fadeSwap {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Base Cards */
+    .card {
+      border-radius: var(--radius-lg);
+      padding: 24px 22px;
+      border: 2px solid var(--border);
+      background: var(--bg-card);
+      transition: background-color 0.32s ease, border-color 0.32s ease;
+    }
+
+    .card-alt {
+      background: var(--bg-card-alt);
+      color: var(--ink-alt);
+      border-color: var(--bg-card-alt);
+    }
+
+    body[data-mode="life"] .card-alt {
+      border-color: var(--border);
+    }
+
+    .eyebrow {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .card-alt .eyebrow {
+      color: #c4b5fd;
+    }
+
+    /* ---------------- HERO ---------------- */
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: center;
+      padding-top: 6px;
+    }
+
+    .hero-copy {
+      order: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .hero-title {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: clamp(38px, 8vw, 60px);
+      font-weight: 700;
+      line-height: 1.04;
+      letter-spacing: -0.035em;
+    }
+
+    .hero-title .accent-word {
+      color: var(--accent);
+    }
+
+    .hero-superpower {
+      font-size: 17px;
+      font-weight: 500;
+      line-height: 1.45;
+      color: var(--ink);
+      max-width: 480px;
+      padding-left: 12px;
+      border-left: 3px solid var(--accent);
+    }
+
+    .hero-bio {
+      font-size: 16.5px;
+      line-height: 1.56;
+      color: var(--ink-muted);
+      max-width: 500px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      margin-top: 4px;
+    }
+
+    .btn-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 10px 18px;
+      border-radius: var(--radius-pill);
+      border: 2px solid var(--border);
+      background: var(--bg-card);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+    }
+
+    .btn-pill:hover {
+      transform: translateY(-2px);
+      box-shadow: 3px 3px 0 var(--accent-soft);
+    }
+
+    .btn-pill.primary {
+      background: var(--toggle-active-bg);
+      color: var(--toggle-active-ink);
+      border-color: var(--toggle-active-bg);
+    }
+
+    .btn-pill.primary:hover {
+      box-shadow: 3px 3px 0 var(--accent-shadow);
+    }
+
+    /* Arch Portrait */
+    .hero-visual {
+      order: 1;
+      position: relative;
+      width: 100%;
+      max-width: 410px;
+      margin: 0 auto;
+      padding-top: 12px;
+    }
+
+    .arch-frame {
+      width: 100%;
+      aspect-ratio: 4 / 4.7;
+      border-radius: 999px 999px 26px 26px;
+      border: 2px solid var(--border);
+      overflow: hidden;
+      background: var(--arch-grad);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .arch-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+      display: block;
+    }
+
+    body[data-mode="life"] .arch-frame img {
+      filter: contrast(1.04) brightness(0.92);
+    }
+
+    .arch-fallback {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 24px;
+      color: var(--ink);
+    }
+
+    .arch-fallback .initials {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 72px;
+      font-weight: 700;
+      letter-spacing: -0.04em;
+      line-height: 1;
+    }
+
+    .arch-fallback .sub {
+      margin-top: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.85);
+      color: #141416;
+      padding: 5px 14px;
+      border-radius: var(--radius-pill);
+      border: 1.5px solid #18181b;
+    }
+
+    .sticker-badge {
+      position: absolute;
+      top: 0;
+      right: 2px;
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      background: var(--accent-badge);
+      border: 2px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      color: var(--ink);
+      transform: rotate(10deg);
+      transition: transform 0.2s ease, background-color 0.32s ease;
+      z-index: 3;
+    }
+
+    .sticker-badge:hover {
+      transform: rotate(0deg) scale(1.05);
+    }
+
+    .sticker-badge svg.ring {
+      width: 100%;
+      height: 100%;
+      animation: spin 18s linear infinite;
+    }
+
+    .sticker-badge .arrow {
+      position: absolute;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .status-float {
+      position: relative;
+      z-index: 2;
+      margin-top: 14px;
+      background: var(--bg-card);
+      border: 2px solid var(--border);
+      border-radius: 22px;
+      padding: 18px 20px;
+      box-shadow: 4px 4px 0 rgba(155, 135, 245, 0.28);
+    }
+
+    .status-dot-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      margin-bottom: 8px;
+    }
+
+    .dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--status-dot);
+      flex-shrink: 0;
+    }
+
+    .status-title {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .status-sub {
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    /* ---------------- EXPERIENCE SECTION (9 TO 5) ---------------- */
+    .section-block {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .work-banner {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding: 28px 24px;
+    }
+
+    .work-banner h2 {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: clamp(26px, 4vw, 34px);
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+    }
+
+    .work-banner p {
+      font-size: 15px;
+      color: var(--ink-alt-muted);
+      max-width: 620px;
+    }
+
+    .banner-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    .banner-chip {
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: var(--radius-pill);
+      background: rgba(196, 181, 253, 0.14);
+      color: #e9d5ff;
+      border: 1px solid rgba(196, 181, 253, 0.28);
+    }
+
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-btn {
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 7px 15px;
+      border-radius: var(--radius-pill);
+      border: 2px solid var(--border);
+      background: transparent;
+      color: var(--ink);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .filter-btn.active {
+      background: var(--toggle-active-bg);
+      color: var(--toggle-active-ink);
+      border-color: var(--toggle-active-bg);
+    }
+
+    .work-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .work-item {
+      background: var(--bg-card);
+      border: 2px solid var(--border);
+      border-radius: 22px;
+      padding: 22px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .work-item:hover {
+      transform: translateY(-3px);
+      box-shadow: 5px 5px 0 var(--accent-soft);
+    }
+
+    .work-tag-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .work-tag {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--bg-pill);
+      border: 1px solid var(--pill-border);
+      padding: 3px 10px;
+      border-radius: var(--radius-pill);
+    }
+
+    .work-title {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 19px;
+      font-weight: 700;
+      line-height: 1.25;
+      margin-top: 8px;
+    }
+
+    .work-desc {
+      font-size: 14.5px;
+      color: var(--ink-muted);
+      line-height: 1.5;
+    }
+
+    .work-more {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      margin-top: 4px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    /* ---------------- 5 TO 9 AFTER-HOURS GRID ---------------- */
+    .curation-head {
+      padding: 26px 24px;
+    }
+
+    .curation-head h2 {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: clamp(26px, 4vw, 34px);
+      line-height: 1.12;
+      margin: 6px 0;
+    }
+
+    .curation-head p {
+      font-size: 15px;
+      color: var(--ink-muted);
+    }
+
+    .curation-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .icon-badge {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--bg-pill);
+      color: var(--accent);
+      border: 1.5px solid var(--pill-border);
+      margin-bottom: 14px;
+    }
+
+    .curation-title {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .curation-body {
+      font-size: 15px;
+      color: var(--ink-muted);
+      line-height: 1.58;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .pill {
+      font-size: 13px;
+      font-weight: 500;
+      padding: 6px 14px;
+      border-radius: var(--radius-pill);
+      background: var(--bg-pill);
+      color: var(--pill-ink);
+      border: 1px solid var(--pill-border);
+    }
+
+    /* ---------------- CONTACT & SOCIALS ---------------- */
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    .cta-card {
+      background: var(--bg-card-alt);
+      color: var(--ink-alt);
+      border: 2px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 36px 26px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 7px 7px 0 var(--accent-shadow);
+    }
+
+    .cta-card h3 {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: clamp(26px, 4vw, 33px);
+      font-weight: 700;
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+      max-width: 400px;
+      margin-bottom: 10px;
+    }
+
+    .cta-card p {
+      font-size: 15px;
+      color: var(--ink-alt-muted);
+      margin-bottom: 22px;
+    }
+
+    .email-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      width: 100%;
+      max-width: 390px;
+      padding: 14px 20px;
+      border-radius: var(--radius-pill);
+      background: #ffffff;
+      color: #141416;
+      font-family: inherit;
+      font-size: 14.5px;
+      font-weight: 600;
+      border: 2px solid #18181b;
+      cursor: pointer;
+      transition: transform 0.15s ease;
+    }
+
+    .email-pill:hover {
+      transform: translateY(-2px);
+    }
+
+    .copy-note {
+      margin-top: 10px;
+      font-size: 12.5px;
+      color: #c4b5fd;
+      min-height: 18px;
+    }
+
+    .cta-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+      margin-top: 6px;
+    }
+
+    .subtle-link {
+      background: none;
+      border: none;
+      color: var(--ink-alt-muted);
+      font-family: inherit;
+      font-size: 12.5px;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      cursor: pointer;
+    }
+
+    .subtle-link:hover {
+      color: #ffffff;
+    }
+
+    .social-card {
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 24px;
+    }
+
+    .social-card .label {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      margin-bottom: 18px;
+    }
+
+    .social-pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .social-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: var(--radius-pill);
+      border: 2px solid var(--border);
+      background: var(--bg-card);
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.15s ease, background-color 0.15s ease;
+    }
+
+    .social-btn:hover {
+      background: var(--bg-pill);
+      transform: translateY(-2px);
+    }
+
+    /* Teaser Flip Banner */
+    .flip-teaser {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 20px 24px;
+      border-radius: var(--radius-lg);
+      border: 2px dashed var(--dashed-border);
+      background: var(--dashed-bg);
+    }
+
+    .flip-teaser p {
+      font-size: 15px;
+      color: var(--ink-muted);
+    }
+
+    .flip-teaser strong {
+      color: var(--ink);
+    }
+
+    footer {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      font-size: 13px;
+      color: var(--ink-muted);
+      padding: 12px 18px 42px;
+    }
+
+    /* ---------------- MODAL ---------------- */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 12, 23, 0.62);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      z-index: 60;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal {
+      width: 100%;
+      max-width: 470px;
+      background: #ffffff;
+      color: #141416;
+      border: 2px solid #18181b;
+      border-radius: var(--radius-lg);
+      padding: 24px 22px;
+      box-shadow: 6px 6px 0 #c4b5fd;
+    }
+
+    .modal-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .modal-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #7c3aed;
+      background: #ede9fe;
+      padding: 3px 10px;
+      border-radius: var(--radius-pill);
+      margin-bottom: 6px;
+    }
+
+    .modal-close {
+      background: #ede9fe;
+      color: #141416;
+      border: 1.5px solid #18181b;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .modal-section {
+      margin-top: 14px;
+    }
+
+    .modal-section h4 {
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #7c3aed;
+      margin-bottom: 4px;
+    }
+
+    .modal-section p {
+      font-size: 14.5px;
+      line-height: 1.52;
+      color: #27242e;
+    }
+
+    /* ---------------- DESKTOP & TABLET ---------------- */
+    @media (min-width: 768px) {
+      .page {
+        padding: 26px 32px 36px;
+      }
+
+      .face {
+        gap: 40px;
+      }
+
+      .hero {
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 48px;
+      }
+
+      .hero-copy {
+        order: 1;
+      }
+
+      .hero-visual {
+        order: 2;
+        max-width: 390px;
+        margin: 0 0 0 auto;
+        padding-bottom: 34px;
+      }
+
+      .status-float {
+        position: absolute;
+        left: -24px;
+        right: 24px;
+        bottom: 0;
+        margin-top: 0;
+      }
+
+      .work-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+      }
+
+      .curation-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 20px;
+      }
+
+      .cta-card {
+        padding: 44px 36px;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .mode-btn {
+        padding: 7px 11px;
+        font-size: 12.5px;
+      }
+      .topbar-inner {
+        padding: 7px 8px 7px 14px;
+      }
+    }
+  </style>
+</head>
+<body data-mode="work">
+  <!-- Subtle background sparkles -->
+  <svg class="doodle d1" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1l2.5 8.5L23 12l-8.5 2.5L12 23l-2.5-8.5L1 12l8.5-2.5z"/></svg>
+  <svg class="doodle d2" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1l2.5 8.5L23 12l-8.5 2.5L12 23l-2.5-8.5L1 12l8.5-2.5z"/></svg>
+  <svg class="doodle d3" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1l2.5 8.5L23 12l-8.5 2.5L12 23l-2.5-8.5L1 12l8.5-2.5z"/></svg>
+  <svg class="doodle d4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M3 12c3-5 6 5 9 0s6 5 9 0"/></svg>
+  <svg class="doodle d5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1l2.5 8.5L23 12l-8.5 2.5L12 23l-2.5-8.5L1 12l8.5-2.5z"/></svg>
+
+  <!-- Sticky Two-Faced Switcher -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="wordmark" href="#top" id="wordmarkLink">ritesh<span>.</span></a>
+      <div class="mode-switch" role="tablist" aria-label="Switch between 9 to 5 and 5 to 9">
+        <button class="mode-btn active" type="button" role="tab" aria-selected="true" data-target="work">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="7" width="20" height="14" rx="2"></rect>
+            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+          </svg>
+          9 to 5
+        </button>
+        <button class="mode-btn" type="button" role="tab" aria-selected="false" data-target="life">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"></path>
+          </svg>
+          5 to 9
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page" id="top">
+    <!-- ==================== FACE 1: 9 TO 5 (WORK) ==================== -->
+    <div class="face" id="face-work">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="hero-eyebrow">Hello there!</div>
+          <h1 class="hero-title">
+            I'm <span class="accent-word">Ritesh</span>
+          </h1>
+          <p class="hero-superpower">
+            My superpower is balancing numbers, contracts, and people without dropping any of the three.
+          </p>
+          <p class="hero-bio">
+            IIT (ISM) Dhanbad graduate and Ex-Junior Executive at Airports Authority of India. Targeting BizOps, commercial operations, and strategy roles.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-pill" href="https://www.linkedin.com/in/ritesh1625/" target="_blank" rel="noopener">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+              LinkedIn
+            </a>
+            <a class="btn-pill" href="https://x.com/riteshm_25" target="_blank" rel="noopener">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+              </svg>
+              X
+            </a>
+            <a class="btn-pill" href="/resume.pdf" download>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              Resume
+            </a>
+            <a class="btn-pill primary" href="#contact-work">
+              Let's Talk
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="arch-frame">
+            <img src="/profile.jpg" alt="Ritesh Mahato" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="arch-fallback" style="display:none;">
+              <div class="initials">RM</div>
+              <div class="sub">Ritesh Mahato</div>
+            </div>
+          </div>
+
+          <a class="sticker-badge" href="#contact-work" aria-label="Open to work - contact Ritesh">
+            <svg class="ring" viewBox="0 0 100 100">
+              <defs>
+                <path id="circlePathWork" d="M 50, 50 m -36, 0 a 36,36 0 1,1 72,0 a 36,36 0 1,1 -72,0" />
+              </defs>
+              <text font-size="9.2" font-weight="700" letter-spacing="1.8" fill="#141416">
+                <textPath href="#circlePathWork">OPEN TO WORK • OPEN TO WORK •</textPath>
+              </text>
+            </svg>
+            <span class="arrow">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </span>
+          </a>
+
+          <div class="status-float">
+            <div class="status-dot-row">
+              <span class="dot"></span>
+              <span>Open to Delhi NCR · Mumbai · Pune · Bengaluru · Hyderabad</span>
+            </div>
+            <div class="status-title">Ex-Junior Executive @ AAI</div>
+            <div class="status-sub">Commercial Operations · 20 months</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience Only Grid -->
+      <section class="section-block" id="experience">
+        <div class="card card-alt work-banner">
+          <div class="eyebrow">Experience · 20 Months</div>
+          <h2>Airports Authority of India</h2>
+          <p>
+            Managed commercial operations, partner contracts, and revenue tracking across airport concessions. Click any experience card below for full context, approach, and impact.
+          </p>
+          <div class="banner-meta">
+            <span class="banner-chip">20 Months Experience</span>
+            <span class="banner-chip">Junior Executive (Commercial)</span>
+            <span class="banner-chip">IIT (ISM) Dhanbad</span>
+          </div>
+        </div>
+
+        <div class="filter-row" aria-label="Filter experience cards">
+          <button class="filter-btn active" data-filter="all" type="button">All</button>
+          <button class="filter-btn" data-filter="revenue" type="button">Revenue</button>
+          <button class="filter-btn" data-filter="partners" type="button">Partners</button>
+          <button class="filter-btn" data-filter="contracts" type="button">Contracts</button>
+        </div>
+
+        <div class="work-grid" id="workList">
+          <article class="work-item" data-category="revenue" data-id="bid-models">
+            <div>
+              <div class="work-tag-row">
+                <span class="work-tag">Revenue</span>
+              </div>
+              <div class="work-title">Commercial Bid Evaluation</div>
+              <div class="work-desc">Evaluated Minimum Guarantee and passenger-linked revenue share models in Excel.</div>
+            </div>
+            <div class="work-more">
+              Read details
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </div>
+          </article>
+
+          <article class="work-item" data-category="partners" data-id="vendor-ops">
+            <div>
+              <div class="work-tag-row">
+                <span class="work-tag">Partners</span>
+              </div>
+              <div class="work-title">60+ Vendor &amp; Lease Operations</div>
+              <div class="work-desc">Handled stakeholder coordination, lease records, and compliance workflows across active operators.</div>
+            </div>
+            <div class="work-more">
+              Read details
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </div>
+          </article>
+
+          <article class="work-item" data-category="revenue" data-id="billing-recon">
+            <div>
+              <div class="work-tag-row">
+                <span class="work-tag">Revenue</span>
+              </div>
+              <div class="work-title">Billing &amp; Revenue Reconciliation</div>
+              <div class="work-desc">Built structured Excel trackers to reconcile dues, invoices, and monthly collections.</div>
+            </div>
+            <div class="work-more">
+              Read details
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </div>
+          </article>
+
+          <article class="work-item" data-category="contracts" data-id="contract-cycles">
+            <div>
+              <div class="work-tag-row">
+                <span class="work-tag">Contracts</span>
+              </div>
+              <div class="work-title">Commercial Contracting &amp; Onboarding</div>
+              <div class="work-desc">Managed 7 commercial award cycles (4 awarded) to onboard partners across airport spaces and services.</div>
+            </div>
+            <div class="work-more">
+              Read details
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Work Contact & Socials -->
+      <section class="footer-grid" id="contact-work">
+        <div class="cta-card">
+          <h3>Always up for a good conversation.</h3>
+          <p>Drop a message for roles, referrals, or just to connect.</p>
+          <button class="email-pill js-copy-email" type="button" data-note="copyNoteWork">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+            <span>ritesh.mv.mahato@gmail.com</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="7" y1="17" x2="17" y2="7"></line>
+              <polyline points="7 7 17 7 17 17"></polyline>
+            </svg>
+          </button>
+          <div class="copy-note" id="copyNoteWork">Click to copy email address</div>
+          <div class="cta-links">
+            <a class="subtle-link" href="mailto:ritesh.mv.mahato@gmail.com">Open Mail app</a>
+            <button class="subtle-link" id="copyIntroBtn" type="button">Copy 3-line intro for referrals</button>
+          </div>
+        </div>
+
+        <div class="card social-card">
+          <div class="label">Find me here</div>
+          <div class="social-pills">
+            <a class="social-btn" href="https://www.linkedin.com/in/ritesh1625/" target="_blank" rel="noopener">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+              LinkedIn
+            </a>
+            <a class="social-btn" href="https://x.com/riteshm_25" target="_blank" rel="noopener">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+              </svg>
+              X
+            </a>
+            <a class="social-btn" href="/resume.pdf" download>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              Resume (PDF)
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Teaser to flip to 5 to 9 -->
+      <div class="flip-teaser">
+        <p>Seen the day job? <strong>Flip to the after-hours side.</strong></p>
+        <button class="btn-pill primary js-flip-to" data-target="life" type="button">
+          Open 5 to 9
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- ==================== FACE 2: 5 TO 9 (AFTER HOURS) ==================== -->
+    <div class="face" id="face-life" hidden>
+      <!-- Hero -->
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="hero-eyebrow">Hello there!</div>
+          <h1 class="hero-title">
+            I'm <span class="accent-word">Ritesh</span>
+          </h1>
+          <p class="hero-superpower">
+            Good at finding patterns in everything - ops, football stats, birth charts, and EDM drops.
+          </p>
+          <p class="hero-bio">
+            Same person, fewer spreadsheets. Outside of work you will find me following Arsenal matchdays, getting back on a skateboard, digging into Vedic astrology charts, or listening to EDM.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-pill" href="https://x.com/riteshm_25" target="_blank" rel="noopener">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+              </svg>
+              X
+            </a>
+            <a class="btn-pill" href="https://www.linkedin.com/in/ritesh1625/" target="_blank" rel="noopener">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+              LinkedIn
+            </a>
+            <button class="btn-pill primary js-flip-to" data-target="work" type="button">
+              See 9 to 5
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="arch-frame">
+            <img src="/profile.jpg" alt="Ritesh Mahato" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="arch-fallback" style="display:none;">
+              <div class="initials">RM</div>
+              <div class="sub">After Hours</div>
+            </div>
+          </div>
+
+          <a class="sticker-badge" href="#after-hours-edit" aria-label="Scroll to after-hours edit">
+            <svg class="ring" viewBox="0 0 100 100">
+              <defs>
+                <path id="circlePathLife" d="M 50, 50 m -36, 0 a 36,36 0 1,1 72,0 a 36,36 0 1,1 -72,0" />
+              </defs>
+              <text font-size="9.2" font-weight="700" letter-spacing="1.8" fill="#f5f2fc">
+                <textPath href="#circlePathLife">AFTER HOURS • AFTER HOURS •</textPath>
+              </text>
+            </svg>
+            <span class="arrow">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"></path>
+              </svg>
+            </span>
+          </a>
+
+          <div class="status-float">
+            <div class="status-dot-row">
+              <span class="dot"></span>
+              <span>Off the clock · Always curious</span>
+            </div>
+            <div class="status-title">Matchdays, music &amp; charts</div>
+            <div class="status-sub">Arsenal · Skateboarding · Jyotish</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- After-Hours Bento Grid -->
+      <section class="section-block" id="after-hours-edit">
+        <div class="card curation-head">
+          <div class="eyebrow">Curations · Off the Clock</div>
+          <h2>The After-Hours Edit</h2>
+          <p>A few things I keep coming back to when the laptop closes.</p>
+        </div>
+
+        <div class="curation-grid">
+          <div class="card">
+            <div class="icon-badge">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"></circle>
+                <polygon points="12 7 16 10 14.5 15 9.5 15 8 10"></polygon>
+                <line x1="12" y1="3" x2="12" y2="7"></line>
+                <line x1="16" y1="10" x2="20.5" y2="9"></line>
+                <line x1="14.5" y1="15" x2="17" y2="19.5"></line>
+                <line x1="9.5" y1="15" x2="7" y2="19.5"></line>
+                <line x1="8" y1="10" x2="3.5" y2="9"></line>
+              </svg>
+            </div>
+            <div class="curation-title">Sports Corner</div>
+            <p class="curation-body">
+              Following Arsenal - matchdays, tactics, and the stats behind them.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="icon-badge">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 18v-6a9 9 0 0 1 18 0v6"></path>
+                <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path>
+              </svg>
+            </div>
+            <div class="curation-title">Live &amp; On Repeat</div>
+            <p class="curation-body">
+              Tracks I keep coming back to - updated directly on Spotify.
+            </p>
+            <div class="pill-row">
+              <a class="social-btn" href="https://open.spotify.com/playlist/3zphhIl5oMzl2fed0NJknT" target="_blank" rel="noopener">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/>
+                </svg>
+                Listen on Spotify
+              </a>
+            </div>
+          </div>
+
+          <div class="card card-alt">
+            <div class="icon-badge">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path>
+                <path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"></path>
+                <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path>
+                <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
+              </svg>
+            </div>
+            <div class="curation-title">Current Rabbit Holes</div>
+            <p class="curation-body" style="color: var(--ink-alt-muted);">
+              Things I enjoy exploring outside spreadsheets - systems, patterns, and creative builds.
+            </p>
+            <div class="pill-row">
+              <span class="pill">Skateboarding</span>
+              <span class="pill">Jyotish</span>
+              <span class="pill">EDM &amp; Concerts</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- After Hours Contact -->
+      <section class="footer-grid" id="contact-life">
+        <div class="cta-card">
+          <h3>Up for football talk, concert recs, or random ideas.</h3>
+          <p>Say hi anytime, no formal subject line required.</p>
+          <button class="email-pill js-copy-email" type="button" data-note="copyNoteLife">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+            <span>ritesh.mv.mahato@gmail.com</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="7" y1="17" x2="17" y2="7"></line>
+              <polyline points="7 7 17 7 17 17"></polyline>
+            </svg>
+          </button>
+          <div class="copy-note" id="copyNoteLife">Click to copy email address</div>
+          <div class="cta-links">
+            <a class="subtle-link" href="mailto:ritesh.mv.mahato@gmail.com">Open Mail app</a>
+          </div>
+        </div>
+
+        <div class="card social-card">
+          <div class="label">Find me here</div>
+          <div class="social-pills">
+            <a class="social-btn" href="https://x.com/riteshm_25" target="_blank" rel="noopener">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+              </svg>
+              X
+            </a>
+            <a class="social-btn" href="https://www.linkedin.com/in/ritesh1625/" target="_blank" rel="noopener">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Teaser to flip back to 9 to 5 -->
+      <div class="flip-teaser">
+        <p>Here for work instead? <strong>Switch back to the 9 to 5 face.</strong></p>
+        <button class="btn-pill primary js-flip-to" data-target="work" type="button">
+          Open 9 to 5
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 Ritesh Mahato
+  </footer>
+
+  <!-- Work Detail Modal -->
+  <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <div class="modal-top">
+        <div>
+          <div class="modal-tag" id="modalTag"></div>
+          <h3 id="modalTitle" style="font-family: 'Space Grotesk', sans-serif; font-size: 21px;"></h3>
+        </div>
+        <button class="modal-close" id="modalClose" aria-label="Close modal" type="button">&times;</button>
+      </div>
+      <div class="modal-section">
+        <h4>Context</h4>
+        <p id="modalContext"></p>
+      </div>
+      <div class="modal-section">
+        <h4>Approach</h4>
+        <p id="modalApproach"></p>
+      </div>
+      <div class="modal-section">
+        <h4>Impact</h4>
+        <p id="modalImpact"></p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const WORK_DETAILS = {
+      "bid-models": {
+        tag: "Revenue",
+        title: "Commercial Bid Evaluation",
+        context: "Multiple contract formats required fair comparison across fixed commitments and traffic-linked upside.",
+        approach: "Evaluated Minimum Guarantee structures alongside passenger-linked revenue share models using Excel comparisons.",
+        impact: "Enabled clearer commercial benchmarking and risk-aware decision support during award reviews."
+      },
+      "vendor-ops": {
+        tag: "Partners",
+        title: "60+ Vendor & Lease Operations",
+        context: "Diverse commercial concessions meant tracking overlapping lease timelines, obligations, and stakeholder queries.",
+        approach: "Centralised lease records and handled day-to-day follow-ups across 60+ active vendors.",
+        impact: "Kept commercial documentation audit-ready and improved coordination speed with operators."
+      },
+      "billing-recon": {
+        tag: "Revenue",
+        title: "Billing & Revenue Reconciliation",
+        context: "High-volume monthly invoicing needed reliable tracking to prevent missed dues or mismatched figures.",
+        approach: "Used structured Excel sheets to monitor billing cycles, payments received, and pending reconciliations.",
+        impact: "Provided cleaner visibility into receivables and reduced manual back-and-forth during monthly reviews."
+      },
+      "contract-cycles": {
+        tag: "Contracts",
+        title: "Commercial Contracting & Onboarding",
+        context: "Commercial airport facilities needed timely renewals and fresh partner onboarding under public procurement guidelines.",
+        approach: "Managed documentation, eligibility checks, evaluations, and internal coordination across 7 commercial award cycles (tendering and contracting).",
+        impact: "Completed 7 cycles with 4 awarded, helping maintain uninterrupted commercial operations."
+      }
+    };
+
+    const INTRO_SNIPPET =
+      "Ritesh Mahato is an IIT (ISM) Dhanbad graduate with 20 months as a Junior Executive at Airports Authority of India.\n" +
+      "He managed commercial operations, 60+ vendors, 7 contract award cycles (4 awarded), and Excel-based revenue reconciliation.\n" +
+      "Open to BizOps, commercial operations, and strategy roles across Delhi NCR, Mumbai, Pune, Bengaluru, and Hyderabad (ritesh.mv.mahato@gmail.com).";
+
+    // Two-Faced Switcher
+    const modeBtns = document.querySelectorAll(".mode-btn");
+    const faceWork = document.getElementById("face-work");
+    const faceLife = document.getElementById("face-life");
+
+    function setMode(mode, shouldScroll) {
+      const isLife = mode === "life";
+      document.body.dataset.mode = isLife ? "life" : "work";
+      faceWork.hidden = isLife;
+      faceLife.hidden = !isLife;
+
+      modeBtns.forEach((btn) => {
+        const active = btn.dataset.target === (isLife ? "life" : "work");
+        btn.classList.toggle("active", active);
+        btn.setAttribute("aria-selected", active ? "true" : "false");
+      });
+
+      const newHash = isLife ? "#5to9" : "#9to5";
+      if (window.location.hash !== newHash) {
+        history.replaceState(null, "", newHash);
+      }
+
+      if (shouldScroll) {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+    }
+
+    modeBtns.forEach((btn) => {
+      btn.addEventListener("click", () => setMode(btn.dataset.target, true));
+    });
+
+    document.querySelectorAll(".js-flip-to").forEach((btn) => {
+      btn.addEventListener("click", () => setMode(btn.dataset.target, true));
+    });
+
+    // Load initial face from URL hash (#5to9 or #9to5)
+    if (window.location.hash === "#5to9") {
+      setMode("life", false);
+    }
+
+    // Filter pills
+    const filterBtns = document.querySelectorAll(".filter-btn");
+    const workItems = document.querySelectorAll(".work-item");
+
+    filterBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        filterBtns.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        const filter = btn.dataset.filter;
+        workItems.forEach((item) => {
+          item.style.display = (filter === "all" || item.dataset.category === filter) ? "flex" : "none";
+        });
+      });
+    });
+
+    // Work modal with scroll lock
+    const modalBackdrop = document.getElementById("modalBackdrop");
+    const modalClose = document.getElementById("modalClose");
+
+    workItems.forEach((item) => {
+      item.addEventListener("click", () => {
+        const data = WORK_DETAILS[item.dataset.id];
+        if (!data) return;
+        document.getElementById("modalTag").textContent = data.tag;
+        document.getElementById("modalTitle").textContent = data.title;
+        document.getElementById("modalContext").textContent = data.context;
+        document.getElementById("modalApproach").textContent = data.approach;
+        document.getElementById("modalImpact").textContent = data.impact;
+        modalBackdrop.classList.add("open");
+        document.body.style.overflow = "hidden";
+      });
+    });
+
+    function closeModal() {
+      modalBackdrop.classList.remove("open");
+      document.body.style.overflow = "";
+    }
+
+    modalClose.addEventListener("click", closeModal);
+    modalBackdrop.addEventListener("click", (e) => {
+      if (e.target === modalBackdrop) closeModal();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && modalBackdrop.classList.contains("open")) closeModal();
+    });
+
+    // Copy email & referral intro
+    const timers = {};
+    function flashNote(elId, msg) {
+      const el = document.getElementById(elId);
+      if (!el) return;
+      el.textContent = msg;
+      clearTimeout(timers[elId]);
+      timers[elId] = setTimeout(() => {
+        el.textContent = "Click to copy email address";
+      }, 2600);
+    }
+
+    document.querySelectorAll(".js-copy-email").forEach((btn) => {
+      btn.addEventListener("click", async () => {
+        const noteId = btn.dataset.note;
+        try {
+          await navigator.clipboard.writeText("ritesh.mv.mahato@gmail.com");
+          flashNote(noteId, "Copied ritesh.mv.mahato@gmail.com");
+        } catch {
+          window.location.href = "mailto:ritesh.mv.mahato@gmail.com";
+        }
+      });
+    });
+
+    document.getElementById("copyIntroBtn").addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(INTRO_SNIPPET);
+        flashNote("copyNoteWork", "Copied 3-line referral intro");
+      } catch {
+        flashNote("copyNoteWork", "Could not copy automatically - please select manually");
+      }
+    });
+  </script>
+</body>
+</html>
